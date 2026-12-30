@@ -2,6 +2,12 @@
 
 Aplicação de análise comercial com Python, FastAPI, SQLite e interface web responsiva. O projeto utiliza uma empresa e uma base de vendas inteiramente fictícias, geradas de forma determinística, para demonstrar engenharia de dados, SQL, visualização e análise de desempenho.
 
+## Demonstração online
+
+**[Acessar SalesIntel](https://salesintel-vkr0.onrender.com/)** · [Documentação da API](https://salesintel-vkr0.onrender.com/docs)
+
+A demonstração roda no plano gratuito do Render. O primeiro acesso após um período de inatividade pode demorar enquanto o serviço inicia. A base SQLite é sintética e é reconstruída automaticamente quando necessário.
+
 ## Funcionalidades
 
 - Indicadores de receita líquida de descontos, lucro bruto, margem, vendas, unidades e ticket médio.
