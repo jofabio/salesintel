@@ -93,7 +93,7 @@ O modelo não inclui impostos, frete, devoluções, despesas operacionais ou flu
 
 ## SQL e Power BI
 
-As consultas em [sql/analyses.sql](sql/analyses.sql) exemplificam JOIN, agregações, CTE e window function. Para explorar o banco, abra `data/sales.db` com um cliente SQLite. O CSV exportado inclui data, produto, categoria, região, canal e medidas em BRL; no Power BI, importe o arquivo pela opção Texto/CSV. Não há arquivo PBIX incluído nesta versão.
+As consultas em [sql/analyses.sql](sql/analyses.sql) exemplificam JOIN, agregações, CTE e window function. Para explorar o banco, abra `data/sales_v2.db` com um cliente SQLite. O CSV exportado inclui data, produto, categoria, região, canal e medidas em BRL; no Power BI, importe o arquivo pela opção Texto/CSV. Não há arquivo PBIX incluído nesta versão.
 
 ## Projeção e limitações
 
