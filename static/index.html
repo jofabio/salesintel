@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SalesIntel | Inteligência comercial</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true">S</span><div><strong>SalesIntel</strong><small>Inteligência comercial</small></div></div><a href="/docs">Documentação da API ↗</a></header>
+<main>
+<div class="intro"><div><p class="kicker">PAINEL COMERCIAL</p><h1>Visão de vendas</h1><p>Desempenho, rentabilidade e tendências em dados simulados.</p></div><button id="export" class="primary">Exportar CSV ↓</button></div>
+<form id="filters" class="filters">
+<label>Data inicial<input type="date" id="start" value="2025-01-01" required></label>
+<label>Data final<input type="date" id="end" value="2025-12-31" required></label>
+<label>Região<select id="region"><option value="">Todas</option></select></label>
+<label>Categoria<select id="category"><option value="">Todas</option></select></label>
+<label>Canal<select id="channel"><option value="">Todos</option></select></label>
+<button type="submit">Aplicar filtros</button><button type="button" id="reset" class="quiet">Limpar</button>
+</form>
+<p id="status" role="status" class="status">Carregando dados...</p>
+<section class="metrics" aria-label="Indicadores comerciais">
+<article><span>Receita líquida</span><strong id="revenue">—</strong><small>Após descontos</small></article>
+<article><span>Lucro bruto</span><strong id="profit">—</strong><small>Receita menos custo</small></article>
+<article><span>Margem bruta</span><strong id="margin">—</strong><small>Lucro / receita</small></article>
+<article><span>Vendas</span><strong id="orders">—</strong><small id="units">— unidades</small></article>
+<article><span>Ticket médio</span><strong id="ticket">—</strong><small>Receita por venda</small></article>
+</section>
+<section class="charts">
+<article class="panel wide"><div class="panel-head"><div><h2>Evolução mensal</h2><p>Receita líquida e lucro bruto</p></div><div class="legend"><span><i></i>Receita</span><span><i class="green"></i>Lucro</span></div></div><canvas id="trend" role="img" aria-label="Gráfico de receita e lucro por mês"></canvas><details><summary>Ver valores mensais</summary><div class="scroll"><table><thead><tr><th>Mês</th><th>Receita</th><th>Lucro</th></tr></thead><tbody id="months"></tbody></table></div></details></article>
+<article class="panel"><h2>Receita por região</h2><p>Participação nas vendas</p><div id="regions" class="bars"></div></article>
+<article class="panel"><h2>Categorias</h2><p>Receita por linha de produtos</p><div id="categories" class="bars"></div></article>
+<article class="panel"><h2>Canal de venda</h2><p>Receita por canal</p><div id="channels" class="bars"></div></article>
+<article class="panel forecast"><h2>Projeção de receita</h2><p id="forecast-method"></p><div id="forecast" class="forecast-values"></div><small id="forecast-source"></small></article>
+</section>
+<section class="panel product-panel"><div class="panel-head"><div><h2>Desempenho por produto</h2><p>Ordenado por receita líquida</p></div><span id="product-count" class="muted"></span></div><div class="scroll"><table><thead><tr><th>Produto</th><th>Categoria</th><th>Unidades</th><th>Receita</th><th>Lucro bruto</th><th>Margem</th></tr></thead><tbody id="products"></tbody></table></div></section>
+<footer>Base 100% sintética · sem dados de clientes reais · não representa uma empresa existente.</footer>
+</main><script src="/static/app.js" defer></script></body></html>
